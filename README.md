@@ -1,29 +1,38 @@
-# 🧠 AI Question-Answer Helper
 
-This project is a simple AI-powered Question-Answer helper built using **FastAPI** and a basic **HTML/CSS/JavaScript** frontend.  
-The system can answer both conversational and factual questions using a custom dictionary-based tool and stores the last 10 user queries as memory.
+
+## ✨ AI Question-Answer Helper
+
+A simple AI-powered question-answering web application built using **FastAPI (Backend)** and **HTML/CSS/JS (Frontend)**.
+This project allows users to ask questions and receive intelligent responses, while also storing the recent query history (memory feature).
 
 ---
 
 ## 🚀 Features
-- Chat interface for asking questions
-- Detects factual queries (example: capital of India → New Delhi)
-- Normal conversational responses for general messages
-- Memory sidebar showing the last 10 queries
-- FastAPI backend with REST endpoint `/chat`
+
+* 🤖 Smart conversational responses
+* 🧠 Memory system that stores last 10 user messages
+* 🌐 FastAPI backend API
+* 🖥 Simple and interactive frontend UI
+* 🔗 AJAX-based communication between frontend and backend
+* 💬 Handles unknown queries with a friendly fallback message
 
 ---
 
-## 🧩 Tech Stack
-- Python, FastAPI, Uvicorn
-- HTML, CSS, JavaScript
-- Git & GitHub
+## 🧰 Tech Stack
+
+| Component    | Technology                 |
+| ------------ | -------------------------- |
+| Backend      | FastAPI (Python)           |
+| Frontend     | HTML, CSS, JavaScript      |
+| Model Logic  | Custom AI Agent with Rules |
+| Memory       | In-app list storage        |
+| API Handling | Fetch / JSON               |
 
 ---
 
 ## 📁 Project Structure
 
-
+```
 AI_QA_Helper/
 │
 ├── main.py
@@ -36,25 +45,53 @@ AI_QA_Helper/
     ├── index.html
     ├── style.css
     └── script.js
+```
 
+---
 
+## 🏃‍♂️ How to Run the Project
+
+### 1️⃣ Install dependencies
+
+```
+pip install -r requirements.txt
+```
+
+### 2️⃣ Start FastAPI server
+
+```
+uvicorn main:app --reload
+```
+
+### 3️⃣ Open the frontend
+
+Open the following link in your browser:
+
+```
+http://127.0.0.1:8000/
+```
 
 
 ---
 
-## ▶️ How to Run
-```bash
-uvicorn main:app --reload
-Then open:
+## 🔮 Future Enhancements
 
-http://127.0.0.1:8000
+* Add login and authentication
+* Improve memory with database integration
+* Add voice input options
+* Deploy on Render / Vercel / Railway
 
-🧪 Sample API Test
+---
 
-curl -X POST http://127.0.0.1:8000/chat \
--H "Content-Type: application/json" \
--d '{"message": "capital of India"}'
+## 🙋‍♀️ Contact
+
+**Dolla Chaitra**
+GitHub Repository: [(https://github.com/Dollachaitra-0608/AI_QA_Helper/tree/master)]
+
+---
+
+### ⭐ If you like this project, give it a star on GitHub!
+
+---
 
 
-# Author
-Dolla Chaitra
