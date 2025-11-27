@@ -22,6 +22,8 @@ The system can answer both conversational and factual questions using a custom d
 ---
 
 ## 📁 Project Structure
+
+
 AI_QA_Helper/
 │
 ├── main.py
@@ -31,9 +33,10 @@ AI_QA_Helper/
 ├── requirements.txt
 │
 └── frontend/
-├── index.html
-├── style.css
-└── script.js
+    ├── index.html
+    ├── style.css
+    └── script.js
+
 
 
 
