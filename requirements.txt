@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+fuzzywuzzy
+python-Levenshtein
+pydantic

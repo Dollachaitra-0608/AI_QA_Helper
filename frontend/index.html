@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Question-Answer Helper</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI Question-Answer Helper</h1>
+        </header>
+
+        <main>
+            <!-- Sidebar for user queries -->
+            <div class="sidebar" id="memory-sidebar">
+                <h3>Memory (Last 10 Queries)</h3>
+                <div id="memory-list">No queries yet.</div>
+            </div>
+
+            <!-- Chat area -->
+            <div class="chat-container">
+                <div id="chat-box">
+                    <div class="ai-msg">Hello! I am your AI assistant. Ask me anything.</div>
+                </div>
+
+                <div class="input-area">
+                    <input type="text" id="user-input" placeholder="Type your message..." autofocus />
+                    <button id="send-btn">Send</button>
+                    <button id="clear-btn">Clear Chat</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
